@@ -1,5 +1,5 @@
 ---
-#programming_course/project_management/backlog.md at main · softboxdev/programming_course
+programming_course/project_management/backlog.md at main · softboxdev/programming_course
 ---
 
 Освоить методы приоритизации задач/требований и научиться анализировать результаты приоритизации: обосновывать решения, выявлять риски и корректировать план работ.
