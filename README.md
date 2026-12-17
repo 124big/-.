@@ -44,7 +44,3 @@
 2. Что будет, если отложить задачу 9 (миграция SDK) на 2 спринта.
 3. Какой метод надёжнее в этом кейсе и почему.
 
-## Ссылки
-
-- Задание: `https://github.com/softboxdev/programming_course/blob/main/project_management/backlog.md`
-- Проект с 15 задачами (Issues + Projects): вкладка Projects вверху репозитория.
